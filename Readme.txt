@@ -14,9 +14,9 @@ https://open-web-calendar.hosted.quelltext.eu/calendar.html?url=https://dennisba
 
 
 Links til Lars's Vagtplan:
-https://dennisbay.github.io/vagtplan-kalender/Lars-kj384hdjet3.ics
+https://dennisbay.github.io/vagtplan-kalender/lars-kj384hdjet3.ics
 
-https://open-web-calendar.hosted.quelltext.eu/calendar.html?url=https://dennisbay.github.io/vagtplan-kalender/Lars-kj384hdjet3.ics&view=month&language=da
+https://open-web-calendar.hosted.quelltext.eu/calendar.html?url=https://dennisbay.github.io/vagtplan-kalender/lars-kj384hdjet3.ics&view=month&language=da
 
 
 Links til 3p Skolens events:
