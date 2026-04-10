@@ -171,8 +171,8 @@ UID:002ef9a66a6e898728dd4b6d82da78c4@dbengineering
 DTSTAMP:20260410T062737Z
 DTSTART;TZID=Europe/Copenhagen:20260506T193000
 DTEND;TZID=Europe/Copenhagen:20260506T210000
-SUMMARY:Jylland - Coachingcafé
-DESCRIPTION:Lokation: Jylland\nOriginal aktivitet: Coachingcafé \nTid i 
+SUMMARY:Jylland - Coachingcaf=C3=A9
+DESCRIPTION:Lokation: Jylland\nOriginal aktivitet: Coachingcaf=C3=A9 \nTid i 
  skema: 19.30-21.00
 END:VEVENT
 BEGIN:VEVENT
@@ -309,8 +309,8 @@ UID:ea4b64f898e2b2d701237733440d49a2@dbengineering
 DTSTAMP:20260410T062737Z
 DTSTART;TZID=Europe/Copenhagen:20260603T193000
 DTEND;TZID=Europe/Copenhagen:20260603T210000
-SUMMARY:Jylland - Coachingcafé
-DESCRIPTION:Lokation: Jylland\nOriginal aktivitet: Coachingcafé \nTid i 
+SUMMARY:Jylland - Coachingcaf=C3=A9
+DESCRIPTION:Lokation: Jylland\nOriginal aktivitet: Coachingcaf=C3=A9 \nTid i 
  skema: 19.30-21.00
 END:VEVENT
 BEGIN:VEVENT
@@ -442,8 +442,8 @@ UID:9cbc19aea5589be9ded9ec6a3402ca02@dbengineering
 DTSTAMP:20260410T062737Z
 DTSTART;TZID=Europe/Copenhagen:20260812T193000
 DTEND;TZID=Europe/Copenhagen:20260812T210000
-SUMMARY:Jylland - Coachingcafé
-DESCRIPTION:Lokation: Jylland\nOriginal aktivitet: Coachingcafé \nTid i 
+SUMMARY:Jylland - Coachingcaf=C3=A9
+DESCRIPTION:Lokation: Jylland\nOriginal aktivitet: Coachingcaf=C3=A9 \nTid i 
  skema: 19.30-21.00
 END:VEVENT
 BEGIN:VEVENT
@@ -521,8 +521,8 @@ UID:1159f6336a46be19b74da8f11ce8ca6c@dbengineering
 DTSTAMP:20260410T062737Z
 DTSTART;TZID=Europe/Copenhagen:20260916T193000
 DTEND;TZID=Europe/Copenhagen:20260916T210000
-SUMMARY:Jylland - Coachingcafé
-DESCRIPTION:Lokation: Jylland\nOriginal aktivitet: Coachingcafé \nTid i 
+SUMMARY:Jylland - Coachingcaf=C3=A9
+DESCRIPTION:Lokation: Jylland\nOriginal aktivitet: Coachingcaf=C3=A9 \nTid i 
  skema: 19.30-21.00
 END:VEVENT
 BEGIN:VEVENT
@@ -566,8 +566,8 @@ UID:315e185c37fa0508dc5f4626743b1e38@dbengineering
 DTSTAMP:20260410T062737Z
 DTSTART;TZID=Europe/Copenhagen:20261014T193000
 DTEND;TZID=Europe/Copenhagen:20261014T210000
-SUMMARY:Jylland - Coachingcafé
-DESCRIPTION:Lokation: Jylland\nOriginal aktivitet: Coachingcafé\nTid i s
+SUMMARY:Jylland - Coachingcaf=C3=A9
+DESCRIPTION:Lokation: Jylland\nOriginal aktivitet: Coachingcaf=C3=A9\nTid i s
  kema: 19.30-21.00
 END:VEVENT
 BEGIN:VEVENT
@@ -618,8 +618,8 @@ UID:e0dc8c4e293a791ed888f388b797cabb@dbengineering
 DTSTAMP:20260410T062737Z
 DTSTART;TZID=Europe/Copenhagen:20261111T193000
 DTEND;TZID=Europe/Copenhagen:20261111T210000
-SUMMARY:Jylland - Coachingcafé
-DESCRIPTION:Lokation: Jylland\nOriginal aktivitet: Coachingcafé\nTid i s
+SUMMARY:Jylland - Coachingcaf=C3=A9
+DESCRIPTION:Lokation: Jylland\nOriginal aktivitet: Coachingcaf=C3=A9\nTid i s
  kema: 19.30-21.00
 END:VEVENT
 BEGIN:VEVENT
